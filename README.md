@@ -75,13 +75,3 @@ Two isolated demo clinics are seeded automatically for testing multi-tenant boun
 - **Authentication:** Firebase Authentication (Google Sign-In) + HTTP-only signed session cookies
 
 ---
-
-## Getting Started
-
-### 1. Environment Variables
-Copy `.env.example` and configure your environment:
-
-```env
-DATABASE_URL="postgresql://..."
-ENCRYPTION_KEY="<32-byte base64 or hex key for AES-256-GCM>"
-APP_URL="http://localhost:3000"
