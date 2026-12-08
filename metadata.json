@@ -1,0 +1,6 @@
+{
+  "name": "Sahay DPDP",
+  "description": "Mobile-first DPDP compliance workflow kit for small Indian businesses, starting with a small clinic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
